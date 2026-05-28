@@ -1,0 +1,74 @@
+$date
+	Thu May 28 01:48:14 2026
+$end
+
+$version
+	Synopsys VCS version X-2025.06-SP1_Full64
+$end
+
+$timescale
+	1ps
+$end
+
+$comment Csum: 1 271c1240d5158db3 $end
+
+
+$scope module ALU_32bit_tb $end
+$var reg 32 ! A [31:0] $end
+$var reg 32 " B [31:0] $end
+$var reg 4 # ALU_Sel [3:0] $end
+$var wire 32 $ ALU_Out [31:0] $end
+$var wire 1 % CarryOut $end
+$var wire 1 & Zero $end
+$var wire 1 ' Overflow $end
+
+$scope module uut $end
+$var wire 32 ! A [31:0] $end
+$var wire 32 " B [31:0] $end
+$var wire 4 # ALU_Sel [3:0] $end
+$var reg 32 $ ALU_Out [31:0] $end
+$var reg 1 % CarryOut $end
+$var wire 1 & Zero $end
+$var reg 1 ' Overflow $end
+$upscope $end
+
+$upscope $end
+
+$enddefinitions $end
+
+#0
+$dumpvars
+x&
+0%
+0'
+b00000000000000000000000000001010 !
+b0000 #
+b00000000000000000000000000000101 "
+b00000000000000000000000000001111 $
+$end
+0&
+#10000
+b0001 #
+b00000000000000000000000000000101 $
+#20000
+b0010 #
+b00000000000000000000000000000000 $
+1&
+#30000
+b0011 #
+b00000000000000000000000000001111 $
+0&
+#40000
+b0100 #
+#50000
+b0101 #
+b11111111111111111111111111110101 $
+#60000
+b0110 #
+b00000000000000000000000000010100 $
+#70000
+b0111 #
+b00000000000000000000000000000101 $
+#80000
+b1000 #
+b00000000000000000000000000000001 $
